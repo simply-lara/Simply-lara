@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="image_8bbf623b.jpg" width="130" alt="Simply programmed" />
+  <img  alt="Simply programmed" />
 </p>
 
 <h3 align="center">Hi there, I'm Lara! 👋 (Simply programmed)</h3>

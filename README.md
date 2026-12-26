@@ -13,4 +13,4 @@ I am an independent **C++ programmer** and high school student passionate about 
 - **Tools:** Git, GitHub
 
 #### 📜 Certifications
-- 👉 **[View All My Certificates (5)](https://github.com)**
+- 👉 **[View All My Certificates (5)](.)**

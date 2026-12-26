@@ -11,3 +11,6 @@ I am an independent **C++ programmer** and high school student passionate about 
 #### 💻 Languages & Tools
 - **Languages:** C++, C (Arduino)
 - **Tools:** Git, GitHub
+
+#### 📜 Certifications
+- 👉 **[View All My Certificates (5)](https://github.com)**

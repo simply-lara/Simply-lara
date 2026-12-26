@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi there, I'm Lara! 👋 (Simply programmed)
 
-<!--
-**simply-lara/Simply-lara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an independent **C++ programmer** and high school student passionate about building software libraries, embedded systems, and problem-solving.
 
-Here are some ideas to get you started:
+- 🌱 Currently focusing on **C++**, **Arduino**, and algorithmic problem-solving.
+- 🛠️ Interested in developing efficient software libraries and hardware projects.
+- ⚡ Exploring microcontrollers and clean code practices.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 💻 Languages & Tools
+![C++](https://shields.io)
+![Arduino](https://shields.io)
+![Git](https://shields.io)
+![GitHub](https://shields.io)

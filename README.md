@@ -1,6 +1,4 @@
-<p align="center">
-  <img  alt="Simply programmed" />
-</p>
+
 
 <h3 align="center">Hi there, I'm Lara! 👋 (Simply programmed)</h3>
 

@@ -1,6 +1,6 @@
 
 
-<h3 align="center">Hi there, I'm Lara! 👋 (Simply programmed)</h3>
+<h3 align="center">Hi there, I'm Lara! 👋       (Simply programmed)</h3>
 
 I am an independent **C++ programmer** and high school student passionate about building software libraries, embedded systems, and problem-solving.
 

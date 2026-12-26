@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://www.pinterest.com/pin/520236194468437609/<img width="474" height="474" alt="image" src="https://github.com/user-attachments/assets/052b0d93-895a-45b4-8c0a-e6c3da99b4d3" />
+    <img src="avatar.jpg" width="130" alt="Simply programmed" />
 " width="130" alt="Simply programmed" />
 </p>
 

@@ -1,4 +1,8 @@
-### Hi there, I'm Lara! 👋 (Simply programmed)
+<p align="center">
+  <img src="https://github.com" width="130" style="border-radius: 50%;" alt="Simply programmed" />
+</p>
+
+<h3 align="center">Hi there, I'm Lara! 👋 (Simply programmed)</h3>
 
 I am an independent **C++ programmer** and high school student passionate about building software libraries, embedded systems, and problem-solving.
 
@@ -7,7 +11,5 @@ I am an independent **C++ programmer** and high school student passionate about 
 - ⚡ Exploring microcontrollers and clean code practices.
 
 #### 💻 Languages & Tools
-![C++](https://shields.io)
-![Arduino](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
+- **Languages:** C++, C (Arduino)
+- **Tools:** Git, GitHub
